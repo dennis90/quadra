@@ -1,0 +1,7 @@
+keyboard
+pyautogui
+screeninfo
+pywin32
+pillow
+pystray
+pyinstaller
