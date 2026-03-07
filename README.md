@@ -1,8 +1,10 @@
 # Quadra: Grid Control System
 
-![Quadra: Grid Control System](header.png)
+![Quadra: Grid Control System](assets/header.png)
 
 A Python application for Windows that lets you control the mouse using only the keyboard, through a recursive grid overlay system.
+
+<video src="assets/use-example-trimmed.mp4" controls></video>
 
 ## Setup
 

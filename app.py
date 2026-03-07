@@ -97,7 +97,7 @@ def create_app():
         icon.stop()
         overlay._schedule(overlay.root.quit)
 
-    tray_image = Image.open(_resource_path('icon.png'))
+    tray_image = Image.open(_resource_path('assets/icon.png'))
     menu = pystray.Menu(pystray.MenuItem('Quit', _quit))
     tray = pystray.Icon('Quadra', tray_image, 'Quadra: Grid Control System', menu)
     threading.Thread(target=tray.run, daemon=True).start()
