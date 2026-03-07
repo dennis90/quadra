@@ -4,7 +4,7 @@
 
 A Python application for Windows that lets you control the mouse using only the keyboard, through a recursive grid overlay system.
 
-<video src="assets/use-example-trimmed.mp4" controls></video>
+<video src="https://github.com/user-attachments/assets/60f8e885-5b6f-47b2-a85e-b7bf9acce99c" controls></video>
 
 ## Setup
 
